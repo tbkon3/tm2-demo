@@ -1,0 +1,1 @@
+var e={platform_admin:`Amministratore di piattaforma`,platform_support:`Supporto di piattaforma`,platform_billing:`Billing di piattaforma`,platform_oncall:`Reperibile di piattaforma`};function t(t){return t===`platform_admin`?`amministratore di piattaforma`:`amministratore di piattaforma (ruolo ${e[t]})`}export{t as n,e as t};

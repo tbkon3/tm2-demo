@@ -1,0 +1,1 @@
+import{i as e}from"./permissions.catalog-BIDNB5mW.js";var t={orgs:{name:e(`platform.view_orgs`),role:`platform_support`},moderate:{name:e(`platform.moderate_content`),role:`platform_admin`},taxonomies:{name:e(`platform.manage_taxonomies`),role:`platform_admin`}};export{t};
