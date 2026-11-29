@@ -1,0 +1,1 @@
+import{a as e,i as t,r as n}from"./moduleCatalog-Dh-4H9pe.js";import{t as r}from"./ModuleNotIncluded.labels-D7jILDtp.js";function i(i,a){let o=t(i),s=e(i);return o===`plan`&&s?a===`dj`?r.inPlanDj(s):r.inPlan(s):o===`mixed`&&s?r.addonAlsoInPlan(n(i),s):r.addon(n(i))}export{i as t};

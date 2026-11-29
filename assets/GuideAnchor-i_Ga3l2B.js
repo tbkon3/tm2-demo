@@ -1,0 +1,1 @@
+import{L as e}from"./button-CbaLZZQY.js";import{s as t}from"./viewports-BlpAdKwm.js";var n=t();function r({id:t,children:r}){return(0,n.jsx)(e,{"data-tm-anchor":t,children:r})}export{r as t};

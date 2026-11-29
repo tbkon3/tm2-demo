@@ -1,0 +1,1 @@
+import{t as e}from"./InertLinks-DRikmgXt.js";import{s as t}from"./viewports-BlpAdKwm.js";var n=t(),r={layout:`fullscreen`};function i(t){return(0,n.jsx)(e,{children:t})}export{i as n,r as t};
