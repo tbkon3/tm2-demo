@@ -1,0 +1,1 @@
+import{o as e}from"./demo-AsoNC_bK.js";var t=`-mx-4 px-4`,n=`md:-mx-6 md:px-6`,r={bleed:`lg:-mx-12 lg:px-12`,inset:`lg:mx-0 lg:px-0`};function i(i=`bleed`){return e()?t:`${t} ${n} ${r[i]}`}export{i as t};

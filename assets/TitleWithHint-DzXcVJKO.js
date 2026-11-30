@@ -1,0 +1,1 @@
+import{s as e}from"./viewports-B1OytaVz.js";var t=e();function n({hint:e,children:n}){return e?(0,t.jsxs)(`div`,{className:`flex items-start gap-1`,children:[n,e]}):n}export{n as t};

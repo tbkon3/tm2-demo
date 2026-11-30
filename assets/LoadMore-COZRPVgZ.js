@@ -1,0 +1,1 @@
+import{t as e}from"./button-CE1mh3fd.js";import{s as t}from"./viewports-B1OytaVz.js";var n=t();function r({label:t,onLoadMore:r,loading:i=!1,disabled:a=!1,className:o}){return r?(0,n.jsx)(e,{type:`button`,variant:`outline`,loading:i,disabled:a,onClick:r,className:o,children:t}):null}export{r as t};

@@ -1,1 +1,0 @@
-import{s as e}from"./viewports-BlpAdKwm.js";var t=e();function n({text:e}){return(0,t.jsx)(`p`,{role:`status`,"aria-live":`polite`,className:`sr-only`,children:e})}export{n as t};
