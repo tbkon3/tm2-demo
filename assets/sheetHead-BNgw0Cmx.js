@@ -1,0 +1,1 @@
+function e(e){return{title:e.title,description:e.description,descriptionHidden:!0,closeLabel:e.close}}function t(e,t){return{title:e.name,description:e.description??t.description,descriptionHidden:!e.description,closeLabel:t.close}}export{t as n,e as t};

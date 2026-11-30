@@ -1,1 +1,0 @@
-import{m as e}from"./demo-DQOw3q3r.js";import{s as t}from"./viewports-BlpAdKwm.js";var n=t();function r({wide:t=!1,extraWide:r=!1,...i}){return(0,n.jsx)(e,{width:r?`wide960`:t?`wide640`:`default`,...i})}export{r as t};

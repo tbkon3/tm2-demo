@@ -1,0 +1,1 @@
+import{o as e}from"./demo-CuHYKeBG.js";import{t}from"./shellGutter-BwXx1v7z.js";import{a as n,s as r}from"./viewports-BlpAdKwm.js";var i=r();function a({children:r,edge:a=`bleed`,className:o}){let s=e(),c=t(a);return(0,i.jsx)(`div`,{className:n(`sticky bottom-16 z-20 flex flex-wrap gap-3 border-t bg-background py-3`,c,!s&&`lg:bottom-0`,o),children:r})}export{a as t};
