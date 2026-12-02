@@ -1,0 +1,1 @@
+var e={draft:0,active:1,paused:2,archived:3},t={daily:0,weekly:1,special:2,event:3},n={badge:0,venue_perk:1,xp_boost:2},r={held:0,available:1,claimed:2,used:3,expired:4,rejected:5},i={delivered:0,already_used:1,expired:2,invalid:3,wrong_venue:4};export{n as a,r as i,t as n,i as r,e as t};

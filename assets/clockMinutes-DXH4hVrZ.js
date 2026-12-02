@@ -1,0 +1,1 @@
+function e(e){let t=e?/(\d{1,2}):(\d{2})/.exec(e):null;if(!t)return;let n=Number(t[1]);return(n<12?n+24:n)*60+Number(t[2])}function t(e){if(!e)return;let t=/(\d+)\s*h\b/.exec(e),n=/(\d+)\s*min\b/.exec(e);if(t||n)return Number(t?.[1]??0)*60+Number(n?.[1]??0)}export{e as n,t};

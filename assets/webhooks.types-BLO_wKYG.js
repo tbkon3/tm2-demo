@@ -1,0 +1,1 @@
+var e={pending_approval:0,pending_verification:1,active:2,failing:3,paused:4,disabled:5,blocked:6,archived:7},t={pending:0,delivering:1,retrying:2,succeeded:3,failed:4,skipped_limit:5,cancelled:6};export{e as n,t};

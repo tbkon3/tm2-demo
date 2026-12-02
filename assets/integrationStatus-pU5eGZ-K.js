@@ -1,0 +1,1 @@
+var e={ok:0,degraded:1,down:2,unknown:3};export{e as t};

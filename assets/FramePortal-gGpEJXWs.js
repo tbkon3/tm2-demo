@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-XKyaHtl9.js";import{U as t}from"./button-C_DC8WVa.js";import{n}from"./frameCover-DprMSgfg.js";var r=e(t(),1);function i({children:e}){let t=n();return t?t.root?(0,r.createPortal)(e,t.root):null:e}export{i as t};

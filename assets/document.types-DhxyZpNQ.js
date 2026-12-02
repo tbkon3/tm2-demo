@@ -1,0 +1,1 @@
+var e={queued:0,sent:1,manual_required:2,issued:3,manual_recorded:4,abandoned:5},t={sale:0,return:1,void:2,not_collected:3,settlement_of_not_collected:4},n={cash:0,electronic:1,mixed:2,voucher:3,not_collected:4},r={draft:0,to_send:1,sending:2,taken:3,transmitted:4,not_delivered:5,delivered:6,rejected:7,replaced:8,cancelled:9};export{n as i,t as n,e as r,r as t};

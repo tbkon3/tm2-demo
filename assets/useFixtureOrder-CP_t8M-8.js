@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-XKyaHtl9.js";import{d as t}from"./viewports-B1OytaVz.js";import{n}from"./tableSort-Q4oPSUs1.js";var r=e(t(),1);function i(e,t,i){let[a,o]=(0,r.useState)(i);return{rows:(0,r.useMemo)(()=>a?n(e,t.find(e=>e.key===a.key),a.direction):e,[e,t,a]),sort:a,onSortChange:o}}export{i as t};

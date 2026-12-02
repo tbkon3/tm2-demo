@@ -1,0 +1,1 @@
+var e=/[-−–]?\s?\d[\d.]*(?:,\d+)?/;function t(t){if(!t)return;let n=e.exec(t);if(!n)return;let r=/^[-−–]/.test(n[0]),i=n[0].replace(/[^\d,]/g,``).replace(`,`,`.`),a=Number(i);return Number.isFinite(a)?r?-a:a:void 0}export{t};
