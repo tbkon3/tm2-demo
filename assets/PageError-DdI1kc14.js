@@ -1,0 +1,1 @@
+import{Pt as e}from"./demo-BOcuRtrI.js";import{s as t}from"./viewports-B1OytaVz.js";var n=t();function r({retryable:t=!0,onRetry:r,className:i,...a}){return(0,n.jsx)(e,{state:`error`,loadingLabel:``,error:{retryable:t,...a},onRetry:r,className:i})}export{r as t};

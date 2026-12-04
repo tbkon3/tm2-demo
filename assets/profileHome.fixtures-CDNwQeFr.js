@@ -1,0 +1,1 @@
+var e={openEntry:e=>`Apri ${e}`},t={title:`Il tuo profilo`,loading:`Carico il tuo profilo`},n={title:`Impostazioni dell'account`,lead:`Quello che configuri: il tuo profilo, la sicurezza, la privacy, cosa ricevi e il tuo lavoro.`,loading:`Carico le impostazioni`};export{t as n,n as r,e as t};

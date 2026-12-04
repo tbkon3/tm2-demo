@@ -1,0 +1,1 @@
+function e(e,{hidden:t,grants:n}={}){return e.map(e=>({...e,items:e.items.filter(e=>!t?.includes(e.key)&&(e.needs===void 0||n===void 0||n.has(e.needs)))})).filter(e=>e.items.length>0)}function t(t,n={}){return e(t,n)[0]?.items[0]?.key}export{e as n,t};
