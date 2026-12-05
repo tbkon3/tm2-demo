@@ -1,1 +1,0 @@
-import{t as e}from"./parts-BlFXnDq8.js";import{n as t,r as n}from"./detail.fixtures-Dvt1B6XL.js";import{s as r}from"./viewports-B1OytaVz.js";var i=r();function a({tab:r}){return(0,i.jsx)(e,{label:n.tabsName,items:t,current:r})}export{a as t};
