@@ -1,0 +1,1 @@
+import{t as e}from"./ManagerPage-D6Ldhips.js";import{s as t}from"./viewports-B1OytaVz.js";var n=t();function r({children:t,...r}){return(0,n.jsx)(e,{...r,children:t===void 0?void 0:(0,n.jsx)(`div`,{className:`@container`,children:t})})}export{r as t};

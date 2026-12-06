@@ -1,1 +1,0 @@
-import{n as e}from"./DjAreaFrame-DwCJ4_Ie.js";import{s as t}from"./viewports-B1OytaVz.js";var n=t();function r({children:t}){return(0,n.jsx)(e,{value:`app`,children:t})}export{r as t};

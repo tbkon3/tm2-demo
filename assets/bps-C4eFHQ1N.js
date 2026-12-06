@@ -1,0 +1,1 @@
+var e=1e4,t=e=>e/100,n=(t,n,r)=>Math[r](t*n/e);export{n,t as r,e as t};
