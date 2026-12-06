@@ -1,1 +1,0 @@
-import{t as e}from"./AccessProvider-cdx5iLNT.js";import{t}from"./ContainedManagerPage-Cw4YR-18.js";import{y as n}from"./organizzazione.fixtures-DCIp9PAH.js";import{s as r}from"./viewports-B1OytaVz.js";var i=r();function a({access:r=n,...a}){return(0,i.jsx)(e,{value:r,children:(0,i.jsx)(t,{section:`settings`,scope:`organization`,activeKey:`settings`,...a})})}export{a as t};
