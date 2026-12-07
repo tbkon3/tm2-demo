@@ -1,0 +1,1 @@
+function e(e,t){let n=e.prepaidCents??0;return[...n>0?[{key:`prepaid`,label:t.prepaid,cents:n}]:[],...e.paidCents>0?[{key:`paid`,label:t.paid,cents:e.paidCents}]:[]]}export{e as t};

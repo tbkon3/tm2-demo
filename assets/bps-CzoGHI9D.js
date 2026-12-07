@@ -1,0 +1,1 @@
+import{s as e}from"./format-BB5l9tUV.js";var t=1e4,n=e=>e/100,r=(t,r=2,i=0)=>e(n(t),r,i),i=(e,n,r)=>Math[r](e*n/t),a=(e,t,n)=>i(e,t,n);export{i as a,n as i,a as n,r,t};
